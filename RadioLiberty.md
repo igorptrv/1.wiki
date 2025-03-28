@@ -22,6 +22,8 @@
 | 16 | 5 ноября 2023 | Николай Тарасов / Иван Соболев |![8__0000](https://github.com/user-attachments/assets/330857e5-f7d8-4e3b-aae2-5440844f13e1)| Расследование судьбы знаменитого советского десантника, ставшего комендантом лагеря восточных войск вермахта. |_(совместно с О. Бэйдой)_ <br>["Прыгнем хорошо!" В поисках подполковника Тарасова ](https://www.svoboda.org/a/prygnem-horosho-v-poiskah-podpolkovnika-tarasova/32667187.html)| [Youtube](https://www.youtube.com/watch?v=ppHRx_SjjVk)|
 | 17 | 3 марта 2024 | Николай Маклаков / Николай Ржевский / Князь Голицын |![9__0000](https://github.com/user-attachments/assets/0c7587d2-415d-41d1-a50e-494fddf9ff33)| История знаменитого афериста, выдававшего себя за знаменитого адвоката. | [Струя сельтерской, или Лже-Маклаков ](https://www.svoboda.org/a/struya-seljterskoy-ili-lzhe-maklakov/32845349.html)| [Youtube](https://www.youtube.com/watch?v=gmns8-VIfaQ)|
 | 18 | 16 июня 2024 | Владимир Валюженич / Владимир Волошин / Владимир Берг / Вл. Валин|![3__0000](https://github.com/user-attachments/assets/cc2d7755-2c30-4e67-9ca4-3c03c26e94d6)| Советский офицер, ставший сотрудником нацистской пропаганды, а потом неприметным эмигрантом. |[Судьба русского Квислинга ](https://www.svoboda.org/a/32994042.html)| [Youtube](https://www.youtube.com/watch?v=iOrYVVnnP0g)|
+| 19 | 4 августа 2024 | Виктор Луи / Viktor Louis |![3__0000](https://github.com/user-attachments/assets/c48d4cb6-5ce8-47e5-9a99-230d5a9a3d13)| Кем на самом деле был дядя знаменитого советского журналиста Виктора Луи? |[Судьба другого Виктора Луи, не менее загадочного](https://www.svoboda.org/a/sudjba-drugogo-viktora-lui-ne-menee-zagadochnogo/33062651.html)|[Youtube](https://www.youtube.com/watch?v=TUkcysIdHNA)|
+
 
 
 
