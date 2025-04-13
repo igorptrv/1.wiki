@@ -20,6 +20,23 @@
 **Фонд 4666. Опись 2.** 
 * [Дела](https://volyn.archives.gov.ua/elekt_archives/elekt_spravi/sprav.php)
 
+## Киевская область (Державний архів Київської області - ДАКО)
+
+### Фильтрационные дела
+
+**Фонд Р-5597.** 
+* [Дела](https://opisi.dako.gov.ua/camps/filtr) (На 14.04.2025 доступны 115830 дел).
+
+### Прочие материалы
+
+* [Картотека жителей Киева периода оккупации](https://babynyar.org/ru/archive/15/card-index/10)
+
+**Фонд Р-5720.** 
+* [Картотека деятелей культуры и искусства периода оккупации](https://babynyar.org/ru/archive/15/card-index/7)
+
+**Фонд Р-5719.** 
+* [Картотека биржи труда периода оккупации](https://babynyar.org/ru/archive/15/card-index/9)
+
 ## Кировоградская область (Державний архів Кіровоградської області - ДАКирО)
 
 ### Фильтрационные дела
@@ -40,7 +57,7 @@
 
 ### Прочие материалы
 
-* [Картотека биржи труда времен оккупации](https://daso.archives.gov.ua/wp-content/earchives/poshuk.php)
+* [Картотека биржи труда периода оккупации](https://daso.archives.gov.ua/wp-content/earchives/poshuk.php)
 * [Записи о смерти военнопленных](https://daso.archives.gov.ua/wp-content/earchives/akt.php)
 * [Переписка военнопленных и остарбайтеров](https://daso.archives.gov.ua/wp-content/earchives/pisma.php)
 
