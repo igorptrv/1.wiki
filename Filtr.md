@@ -4,7 +4,7 @@
 
 ### Фильтрационные дела
 
-**Фонд 6023** 
+**Фонд P-6023** 
 * [Описи](https://drive.google.com/drive/folders/1JvTZsK8dkN855lq5qwLH9aYMsmknZ--M)
 * [Дела описи 3: трофейные карточки военнопленных](https://drive.google.com/drive/folders/1g1NUCrav7TcmUUAg3FuNLiB9kxbMXAjF)
 
