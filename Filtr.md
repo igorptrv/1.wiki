@@ -35,3 +35,16 @@
 * [Картотека биржи труда времен оккупации](https://daso.archives.gov.ua/wp-content/earchives/poshuk.php)
 * [Записи о смерти военнопленных](https://daso.archives.gov.ua/wp-content/earchives/akt.php)
 * [Переписка военнопленных и остарбайтеров](https://daso.archives.gov.ua/wp-content/earchives/pisma.php)
+
+## Черниговская область ( Державний архів Чернігівської області - ДАЧернО)
+
+### Фильтрационная картотека
+* [Карточки остарбайтеров, военнопленных (в т.ч. трофейные)](https://babynyar.org/ru/archive/32/card-index/14)
+
+### Фильтрационные дела
+**Фонд P-8840.** 
+* [Описи](https://cn.archives.gov.ua/Opis/8840/%D0%A0-8840.php)
+
+### Прочие материалы
+
+* [Картотека оккупации](https://babynyar.org/ru/archive/32/card-index/13)
