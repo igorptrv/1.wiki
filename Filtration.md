@@ -86,6 +86,14 @@
 * [Описи](https://archive.mk.ua/nda/funds-after-1917/r5801-r6400/)
 <hr/>
 
+## Одесская область (Державний архів Одеської області - ДАОО)
+
+### Фильтрационные и следственные дела
+
+**Фонд P-8065** 
+* Доступны несколько десятков [следственных дел](https://archive.od.gov.ua/wp-content/uploads/metrics/r-8065-op-2-represovani/)
+<hr/>
+
 ## Полтавская область (Державний архів Полтавської області - ДАПО)
 
 ### Фильтрационные дела
@@ -119,6 +127,14 @@ _Пример:_ Я хочу найти дело Ф.9106 Оп.3 Д. 1000. Я от
 * [Картотека биржи труда периода оккупации](https://daso.archives.gov.ua/wp-content/earchives/poshuk.php)
 * [Записи о смерти военнопленных](https://daso.archives.gov.ua/wp-content/earchives/akt.php)
 * [Переписка военнопленных и остарбайтеров](https://daso.archives.gov.ua/wp-content/earchives/pisma.php)
+<hr/>
+
+## Херсонская область (Державний архів Херсонської області - ДАХеО)
+
+### Фильтрационные и следственные дела
+
+**Фонд P-4033** 
+* Доступны несколько десятков [фильтрационных и следственных дел](https://kherson.archives.gov.ua/fondy-ta-dovidkovyj-aparat/oczyfrovani-dokumenty/fond-%E2%84%96-r-4033-upravlinnya-sluzhby-bezpeky-ukrayiny-v-hersonskij-oblasti/)
 <hr/>
 
 ## Хмельницкая область (Державний архів Хмельницької області - ДАХмО)
