@@ -24,6 +24,11 @@
 | 18 | 16 июня 2024 | Владимир Валюженич / Владимир Волошин / Владимир Берг / Вл. Валин|![3__0000](https://github.com/user-attachments/assets/cc2d7755-2c30-4e67-9ca4-3c03c26e94d6)| Советский офицер, ставший сотрудником нацистской пропаганды, а потом неприметным эмигрантом. |[Судьба русского Квислинга ](https://www.svoboda.org/a/32994042.html)| [Youtube](https://www.youtube.com/watch?v=iOrYVVnnP0g)|
 | 19 | 4 августа 2024 | Виктор Луи / Viktor Louis |![3__0000](https://github.com/user-attachments/assets/c48d4cb6-5ce8-47e5-9a99-230d5a9a3d13)| Кем на самом деле был дядя знаменитого советского журналиста Виктора Луи? |[Судьба другого Виктора Луи, не менее загадочного](https://www.svoboda.org/a/sudjba-drugogo-viktora-lui-ne-menee-zagadochnogo/33062651.html)|[Youtube](https://www.youtube.com/watch?v=TUkcysIdHNA)|
 | 20 | 23 марта 2025 | Дмитрий Василенко |![2](https://github.com/user-attachments/assets/2442a704-b18a-4d7b-870c-6a0bd3533269)| История невероятного побега советского военнопленного.|[Большая прогулка лейтенанта Василенко.](https://www.svoboda.org/a/33356602.html)| [Radio Liberty](https://rfe-audio-ns.akamaized.net/ru/2025/03/23/20250323-090500-ru081-program.mp3)| 
+| 21 | 1 июля 2025 | Константин Добровольский |![2](https://github.com/user-attachments/assets/b98d846d-0a8f-44b5-abf3-67c9053bfb92)|Реконструкция биографии деда новой главы MI-6.|[В поисках Добровольского.](https://www.svoboda.org/a/v-poiskah-dobrovoljskogo-kem-byl-ded-novoy-glavy-britanskoy-razvedki/33458509.html)| [Radio Liberty](https://rfe-audio-ns.akamaized.net/ru/2025/07/01/20250701-090500-ru081-program_hq.mp3)| 
+
+
+
+
 
 
 
